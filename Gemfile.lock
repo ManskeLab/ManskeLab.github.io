@@ -100,7 +100,6 @@ GEM
       hashery (~> 2.0)
       ruby-rc4
       ttfunk
-    posix-spawn (0.3.15)
     public_suffix (5.0.1)
     racc (1.6.2)
     rainbow (3.1.1)
@@ -143,7 +142,7 @@ PLATFORMS
 DEPENDENCIES
   html-proofer (~> 5.0)
   jekyll (~> 4.3)
-  jekyll-feedpos
+  jekyll-feed
   jekyll-redirect-from
   jekyll-sitemap
   jekyll-spaceship
